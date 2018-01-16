@@ -8,5 +8,6 @@ There is one page for each topic. Most contributions are additions to **existing
 1. Scroll to the part of the page where you'd like to make your contribution.
 1. Make a new header by clicking the `h2` button or simply typing `##`, then typing the header name.
 1. Write your instructions. All pages are written with a simple formatting code called Markdown. :confused: To see what Markdown looks like, just put this page in edit mode, and toggle back and forth between the `Write` and `Preview` tabs. Also use [this reference doc](http://commonmark.org/help/).
+
 Want to add an image or a video? Go to the `github` page on the right sidebar and read the 'how to' instructions there!
 
