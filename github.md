@@ -1,4 +1,20 @@
-## how to link to a video on a github wiki
+## how to add an image on a github wiki page
+You'll need an image URL.
+* If the image is already online:
+  * right-click on the image and copy the image address
+  * back on the wiki page, click the image icon, and paste the image URL where requested
+  * click the `Preview` tab to see what it looks like
+  * go back to the `Write` tab to move the image code or to continue editing
+* If the image is a file on your computer, then use this workaround:
+  * go [here](https://github.com/woodstockcs/support/issues/new)
+  * drag your image file into the grey box in the center of the screen
+  * after you drop the image file there, github automatically uploads it and provides you with the Markdown code for it
+  * copy the Markdown code that appears, then close that tab without clicking the `Submit New Issue` button
+  * paste the Markdown code into your wiki page where you want the image to appear
+  * click the `Preview` tab to see what it looks like
+  * go back to the `Write` tab to move the image code or to continue editing
+
+## how to link to a video on a github wiki page
 
 Use this code template:
 ```
