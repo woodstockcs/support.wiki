@@ -19,7 +19,7 @@ The fourth number is H. H controls the height of the ellipse. Because I changed 
 ![](https://user-images.githubusercontent.com/7727226/35164829-f433c0ee-fd19-11e7-9769-df64c68c9ac4.png)
 
 
-##How To Animate A Shape In Khan Academy
+## How To Animate A Shape In Khan Academy
 
 First define the variables xPos, yPos. This will look like "var xPos = 10;
 var yPos = 200;". These will be the starting position of the shape. Than when you are writing the coordinates of the shape, put in xPos, yPos. Finally, write in the amount you want each variable to move. This will look like "xPos+= 5; yPos+= 0;". A positive number will move the shape to the right if its the xPos and it'll move the shape up if its the yPos. A negative number will move the shape to the left if its the xPos and it'll move the shape up if its the yPos. O won't move the shape in any direction. 
