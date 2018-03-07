@@ -1,4 +1,16 @@
-## how to add an image on a github wiki page
+## how to add an image on a github _blog_ page
+**note this only works for adding images to a github _blog_** ... if you need to add an image to a github _wiki_, check [here](#how-to-add-an-image-on-a-github-wiki-page)
+
+You'll need an image URL.
+* If the image is already online:
+  * right-click on the image and copy the image address
+  * back on the blog page use the `img` tag
+* If the image is a file on your computer, then do this:
+  *
+
+## how to add an image on a github _wiki_ page
+**note this only works for adding images to a github _wiki_** ... if you need to add an image to a github _blog_, check [here](#how-to-add-an-image-on-a-github-blog-page)
+
 You'll need an image URL.
 * If the image is already online:
   * right-click on the image and copy the image address
