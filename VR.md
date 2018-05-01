@@ -8,4 +8,4 @@
 * [Oculus Rift library for Processing](https://github.com/codeanticode/processing-oculus) based on [these pde files](https://github.com/kougaku/OculusRiftP5)
 * [OpenVR for Processing](https://github.com/Dawars/openvr-for-processing)
 * [VR tutorial for Android Mode in Processing](http://android.processing.org/tutorials/vr_intro/index.html)
-* [google cardboard[(https://developers.google.com/vr/)
+* [google cardboard](https://developers.google.com/vr/)
