@@ -1,3 +1,8 @@
+# getting started
+* [video 1](https://www.youtube.com/watch?v=jhEfT9YjLcU)
+* [examples 1](https://github.com/SonarSystems/A-Frame-WebVR-Tutorials)
+
+
 # Articles
 * https://www.wsj.com/articles/oculus-go-is-the-200-headset-that-could-make-you-try-vr-1525195800?emailToken=448d785815a8c329b45498edd920291atAz2aDrJVr%2F5AlacPp2ORRomGsGtwBVRxpSMmsCTh5olvsvtREJnaH2aJzfrpWLCV6kgu18FglVOS1wFbhkmKQCqj1LyjdaotaXdCu8J6LXNxuSuvr62fuAIJ8rbl2lm
 
