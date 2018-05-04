@@ -2,7 +2,9 @@
 * [glitch](https://glitch.com/)
 * [starter code to remix on glitch](https://glitch.com/edit/#!/remix/bone-teal)
 * [video 1](https://www.youtube.com/watch?v=jhEfT9YjLcU)
-* [examples 1](https://github.com/SonarSystems/A-Frame-WebVR-Tutorials)
+* examples:
+[1](https://github.com/SonarSystems/A-Frame-WebVR-Tutorials)
+[2](https://altspacevr.github.io/aframe/examples/)
 * [a-frame docs](https://aframe.io/docs/0.8.0/introduction/)
 
 # Articles
@@ -20,9 +22,13 @@
 * [first game](https://medium.com/samsung-internet-dev/making-my-first-webvr-game-using-a-frame-d8096bfca28)
 * [WebVR Boilerplate](https://github.com/borismus/webvr-boilerplate)
 * [how to build a basic demo](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Building_up_a_basic_demo_with_A-Frame)
+* [multiplayer how to](https://github.com/Srushtika/realtime-multiplayer-webvr-aframe/blob/master/tutorial.md)
+* [low poly game](https://hacks.mozilla.org/2018/03/immersive-aframe-low-poly/)
 
 # Tools
 * [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main)
+* [flickr 360 photos](https://www.flickr.com/groups/equirectangular/)
+* [googly eyes for VR headsets](https://medium.com/teague-labs/googley-eyes-for-vr-masks-5a1aa6ed422b)
 
 # Examples
 * [A Saturday Night](https://aframe.io/a-saturday-night/)
