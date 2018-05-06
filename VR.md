@@ -11,6 +11,7 @@
 * https://www.wsj.com/articles/oculus-go-is-the-200-headset-that-could-make-you-try-vr-1525195800?emailToken=448d785815a8c329b45498edd920291atAz2aDrJVr%2F5AlacPp2ORRomGsGtwBVRxpSMmsCTh5olvsvtREJnaH2aJzfrpWLCV6kgu18FglVOS1wFbhkmKQCqj1LyjdaotaXdCu8J6LXNxuSuvr62fuAIJ8rbl2lm
 * https://venturebeat.com/2018/02/01/webvr-is-becoming-webxr-to-make-a-simple-unified-framework-for-all-devices/
 * [360 journalism](https://medium.com/journalism360/immersive-data-visualisation-a-brief-update-on-our-journalism-360-grant-99b37acfb3b2)
+* VR in the classroom [1](https://thejournal.com/articles/2018/01/11/making-virtual-reality-a-reality-in-todays-classrooms.aspx) [2](https://www.iste.org/explore/articleDetail?articleid=883)
 
 # 360 videos
 * [youtube playlist](https://www.youtube.com/playlist?list=PLw-wAWuoxiQlcPLfX9sDchst6IzwHgI89)
