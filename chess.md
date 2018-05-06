@@ -1,1 +1,1 @@
-[lichess.org](lichess.org)
+play online at [lichess.org](http://www.lichess.org)
