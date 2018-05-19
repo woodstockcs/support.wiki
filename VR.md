@@ -12,7 +12,8 @@
 * https://venturebeat.com/2018/02/01/webvr-is-becoming-webxr-to-make-a-simple-unified-framework-for-all-devices/
 * [360 journalism](https://medium.com/journalism360/immersive-data-visualisation-a-brief-update-on-our-journalism-360-grant-99b37acfb3b2)
 * VR in the classroom [1](https://thejournal.com/articles/2018/01/11/making-virtual-reality-a-reality-in-todays-classrooms.aspx) [2](https://www.iste.org/explore/articleDetail?articleid=883)
-
+* [Don McCurdy blog](https://www.donmccurdy.com/)
+ 
 # 360 videos
 * [youtube playlist](https://www.youtube.com/playlist?list=PLw-wAWuoxiQlcPLfX9sDchst6IzwHgI89)
 
