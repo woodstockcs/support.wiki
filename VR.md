@@ -7,6 +7,12 @@
 [2](https://altspacevr.github.io/aframe/examples/)
 * [a-frame docs](https://aframe.io/docs/0.8.0/introduction/)
 
+# dream school links
+* [original videos](https://drive.google.com/drive/folders/1Y-Xr3bEAwcuB9mNaiSOEuP0suD-mD723)
+* [github assets](https://github.com/woodstockcs/dream-school/tree/master/assets)
+* [join the glitch project](https://glitch.com/edit/#!/join/3a306953-5d7d-45db-bbdc-d2aa53ea27b2)
+* [view the project](https://wcs-dream-school.glitch.me/)
+
 # Articles
 * https://www.wsj.com/articles/oculus-go-is-the-200-headset-that-could-make-you-try-vr-1525195800?emailToken=448d785815a8c329b45498edd920291atAz2aDrJVr%2F5AlacPp2ORRomGsGtwBVRxpSMmsCTh5olvsvtREJnaH2aJzfrpWLCV6kgu18FglVOS1wFbhkmKQCqj1LyjdaotaXdCu8J6LXNxuSuvr62fuAIJ8rbl2lm
 * https://venturebeat.com/2018/02/01/webvr-is-becoming-webxr-to-make-a-simple-unified-framework-for-all-devices/
