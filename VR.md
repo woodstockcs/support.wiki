@@ -22,6 +22,8 @@
  
 # 360 videos
 * [youtube playlist](https://www.youtube.com/playlist?list=PLw-wAWuoxiQlcPLfX9sDchst6IzwHgI89)
+* [roller coaster](https://youtu.be/-xNN-bJQ4vI)
+* [skydiving](https://youtu.be/S5XXsRuMPIU)
 
 # Coding
 * [Oculus Rift library for Processing](https://github.com/codeanticode/processing-oculus) based on [these pde files](https://github.com/kougaku/OculusRiftP5)
