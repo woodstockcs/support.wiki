@@ -48,3 +48,6 @@
 # Examples
 * [A Saturday Night](https://aframe.io/a-saturday-night/)
 *
+
+# WoodstockCS Cardboard Viewer v1
+* [QR code for configuration](qr_viewer_profile.png)
