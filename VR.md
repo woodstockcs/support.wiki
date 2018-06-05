@@ -50,11 +50,10 @@
 *
 
 # WoodstockCS Cardboard Viewer v1
-[[/files/qr_viewer_profile.png|QR Viewer Profile]]
-![profile](/files/qr_viewer_profile.png)
+![profile](https://github.com/woodstockcs/support/blob/master/files/qr_viewer_profile.png)
 
 Tested on:
-* in YT and GCard app on iPhone SE with iOS 11.3.1 seems best with QR scan and no case
-* in YT 360 on iPhone 8 with iOS 11.2.6. seems best with QR scan and no case
+* in YT and GCard app on iPhone SE with iOS 11.3.1 seems best with QR scan and no case (Smith, June 5)
+* in YT 360 on iPhone 8 with iOS 11.2.6. seems best with QR scan and no case (Logan, June 5)
 
 
